@@ -179,30 +179,38 @@ export function PushNotificationModal() {
             <p className="text-xs text-zinc-500">{t("deniedIncognitoNote")}</p>
           </div>
         ) : (
-          <div className="space-y-2 px-6 py-5">
-            <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500">
-              {t("modalBenefitsTitle")}
+          <div className="space-y-4 px-6 py-5">
+            <p
+              role="note"
+              className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2.5 text-sm font-medium leading-relaxed text-amber-950"
+            >
+              {t("modalImportant")}
             </p>
-            <ul className="space-y-2 text-sm text-zinc-700">
-              <li className="flex gap-2">
-                <span className="text-emerald-600" aria-hidden>
-                  •
-                </span>
-                {t("modalBenefit1")}
-              </li>
-              <li className="flex gap-2">
-                <span className="text-emerald-600" aria-hidden>
-                  •
-                </span>
-                {t("modalBenefit2")}
-              </li>
-              <li className="flex gap-2">
-                <span className="text-emerald-600" aria-hidden>
-                  •
-                </span>
-                {t("modalBenefit3")}
-              </li>
-            </ul>
+            <div className="space-y-2">
+              <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500">
+                {t("modalBenefitsTitle")}
+              </p>
+              <ul className="space-y-2 text-sm text-zinc-700">
+                <li className="flex gap-2">
+                  <span className="text-emerald-600" aria-hidden>
+                    •
+                  </span>
+                  {t("modalBenefit1")}
+                </li>
+                <li className="flex gap-2">
+                  <span className="text-emerald-600" aria-hidden>
+                    •
+                  </span>
+                  {t("modalBenefit2")}
+                </li>
+                <li className="flex gap-2">
+                  <span className="text-emerald-600" aria-hidden>
+                    •
+                  </span>
+                  {t("modalBenefit3")}
+                </li>
+              </ul>
+            </div>
           </div>
         )}
 
