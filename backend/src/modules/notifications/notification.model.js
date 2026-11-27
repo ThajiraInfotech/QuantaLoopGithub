@@ -11,6 +11,7 @@ const NOTIFICATION_TYPES = [
   "relevant_category_activity",
   "coordination_follow_up",
   "introduction_request",
+  "membership_follow_up",
 ];
 
 const notificationSchema = new mongoose.Schema(

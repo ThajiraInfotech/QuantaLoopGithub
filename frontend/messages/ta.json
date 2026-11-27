@@ -1482,7 +1482,8 @@
         "inDiscussion": "பேச்சுவார்த்தையில்",
         "discussion": "பேச்சுவார்த்தை",
         "update": "புதுப்பிப்பு",
-        "opportunity": "வாய்ப்பு"
+        "opportunity": "வாய்ப்பு",
+        "membership": "உறுப்பினர்"
       },
       "headlines": {
         "dealCompleted": "ஒப்பந்தம் முடிந்தது",
@@ -1497,6 +1498,7 @@
         "newOpportunity": "உங்களுக்கான புதிய வாய்ப்பு",
         "savedOpportunityUpdated": "சேமித்த வாய்ப்பு புதுப்பிக்கப்பட்டது",
         "introductionRequested": "அறிமுகம் கோரப்பட்டது",
+        "membershipFollowUp": "நீங்கள் வாய்ப்புகளைத் தவறவிடுகிறீர்கள்",
         "update": "புதுப்பிப்பு"
       },
       "terminal": {

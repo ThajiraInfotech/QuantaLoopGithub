@@ -12,6 +12,9 @@ import type { Notification } from "@/types/notification";
 export function notificationDestination(
   notification: Notification
 ): string | null {
+  if (notification.type === "membership_follow_up") {
+    return ROUTES.onboardingMembership;
+  }
   if (notification.relatedInterestId) {
     return ROUTES.interestsOpen(notification.relatedInterestId);
   }

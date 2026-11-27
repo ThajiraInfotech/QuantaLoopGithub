@@ -1482,7 +1482,8 @@
         "inDiscussion": "चर्चा में",
         "discussion": "चर्चा",
         "update": "अपडेट",
-        "opportunity": "अवसर"
+        "opportunity": "अवसर",
+        "membership": "सदस्यता"
       },
       "headlines": {
         "dealCompleted": "सौदा पूर्ण",
@@ -1497,6 +1498,7 @@
         "newOpportunity": "आपके लिए नया अवसर",
         "savedOpportunityUpdated": "सहेजा अवसर अपडेट",
         "introductionRequested": "परिचय अनुरोधित",
+        "membershipFollowUp": "आप अवसरों से चूक रहे हैं",
         "update": "अपडेट"
       },
       "terminal": {

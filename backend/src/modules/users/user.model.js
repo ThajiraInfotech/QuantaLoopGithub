@@ -82,12 +82,26 @@ const userSchema = new mongoose.Schema(
     trialStartedAt: { type: Date, default: null },
     trialEndsAt: { type: Date, default: null, index: true },
     trialConsumed: { type: Boolean, default: false, index: true },
+    /**
+     * Unpaid membership nudge drip (email + in-app + push).
+     * Internal only — not exposed on public user JSON.
+     */
+    membershipFollowUpCount: { type: Number, default: 0, min: 0 },
+    membershipFollowUpLastSentAt: { type: Date, default: null },
     /** Legal consent at registration — admin proof only (not exposed to members). */
     termsAcceptedAt: { type: Date, default: null },
     termsVersion: { type: String, trim: true, default: null, maxlength: 40 },
   },
   { timestamps: true }
 );
+
+userSchema.index({
+  role: 1,
+  accountStatus: 1,
+  membershipFollowUpCount: 1,
+  membershipFollowUpLastSentAt: 1,
+  createdAt: 1,
+});
 
 userSchema.pre("save", function syncVerifiedFlag() {
   this.isVerified = this.verificationStatus === "verified";

@@ -33,11 +33,14 @@ export function getBellPreviewItem(notification: Notification): BellPreviewItem 
     subtitle = notification.message.split(".")[0]?.slice(0, 80) ?? "";
   }
 
-  const href = notification.relatedInterestId
-    ? ROUTES.interestsOpen(notification.relatedInterestId)
-    : notification.relatedMaterialId
-      ? ROUTES.materialDetail(notification.relatedMaterialId)
-      : null;
+  const href =
+    notification.type === "membership_follow_up"
+      ? ROUTES.onboardingMembership
+      : notification.relatedInterestId
+        ? ROUTES.interestsOpen(notification.relatedInterestId)
+        : notification.relatedMaterialId
+          ? ROUTES.materialDetail(notification.relatedMaterialId)
+          : null;
 
   const meta = getCategoryMeta(notification);
 

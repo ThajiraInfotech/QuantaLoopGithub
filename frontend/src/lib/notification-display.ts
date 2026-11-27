@@ -84,6 +84,7 @@ export function isActionableNotification(notification: Notification): boolean {
     case "response_reminder":
       return !status || status === "pending";
     case "coordination_follow_up":
+    case "membership_follow_up":
       return true;
     default:
       return false;
@@ -115,6 +116,7 @@ export function getNotificationCategory(
   switch (type) {
     case "interest_received":
     case "response_reminder":
+    case "membership_follow_up":
       return "needs_response";
     case "interest_accepted":
     case "interest_workflow_update":
@@ -166,6 +168,8 @@ export function getDisplayCategoryLabel(notification: Notification): string {
     case "interest_received":
     case "response_reminder":
       return "NEEDS RESPONSE";
+    case "membership_follow_up":
+      return "MEMBERSHIP";
     case "interest_accepted":
       return "DISCUSSION";
     case "interest_workflow_update":
@@ -220,6 +224,8 @@ function headlineFromType(
       return "Saved opportunity updated";
     case "introduction_request":
       return "Introduction requested";
+    case "membership_follow_up":
+      return "You're missing opportunities";
     default:
       return storedTitle?.trim() || "Update";
   }
@@ -287,6 +293,8 @@ export function getDisplayCategoryLabelKey(
     case "interest_received":
     case "response_reminder":
       return "chips.needsResponse";
+    case "membership_follow_up":
+      return "chips.membership";
     case "interest_accepted":
       return "chips.discussion";
     case "interest_workflow_update":
@@ -340,6 +348,8 @@ function headlineKeyFromType(
       return "headlines.savedOpportunityUpdated";
     case "introduction_request":
       return "headlines.introductionRequested";
+    case "membership_follow_up":
+      return "headlines.membershipFollowUp";
     default:
       return storedTitle?.trim() ? "headlines.custom" : "headlines.update";
   }

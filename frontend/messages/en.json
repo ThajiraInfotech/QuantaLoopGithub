@@ -1484,7 +1484,8 @@
         "inDiscussion": "IN DISCUSSION",
         "discussion": "DISCUSSION",
         "update": "UPDATE",
-        "opportunity": "OPPORTUNITY"
+        "opportunity": "OPPORTUNITY",
+        "membership": "MEMBERSHIP"
       },
       "headlines": {
         "dealCompleted": "Deal completed",
@@ -1499,6 +1500,7 @@
         "newOpportunity": "New opportunity for you",
         "savedOpportunityUpdated": "Saved opportunity updated",
         "introductionRequested": "Introduction requested",
+        "membershipFollowUp": "You're missing opportunities",
         "update": "Update"
       },
       "terminal": {

@@ -4,6 +4,9 @@ const http = require("http");
 const { loadEnv } = require("./config/env");
 const { connectDatabase } = require("./config/database");
 const { createApp } = require("./app");
+const {
+  startMembershipFollowUpJob,
+} = require("./modules/membership-followups/membership-followup.job");
 
 async function start() {
   const env = loadEnv();
@@ -13,6 +16,7 @@ async function start() {
 
   server.listen(env.PORT, () => {
     process.stdout.write(`Quanta Loop API listening on port ${env.PORT}\n`);
+    startMembershipFollowUpJob(env);
   });
 }
 

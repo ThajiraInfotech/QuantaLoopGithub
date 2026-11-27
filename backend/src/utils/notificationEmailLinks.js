@@ -5,6 +5,9 @@ function buildNotificationActionUrl(env, notification) {
   const base = String(env.CLIENT_ORIGIN || "").replace(/\/$/, "");
   if (!base) return "/dashboard";
 
+  if (notification.type === "membership_follow_up") {
+    return `${base}/onboarding/membership`;
+  }
   if (notification.relatedInterestId) {
     return `${base}/dashboard/interests?open=${encodeURIComponent(notification.relatedInterestId)}`;
   }

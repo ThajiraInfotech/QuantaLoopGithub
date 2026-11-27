@@ -102,6 +102,14 @@ function introductionRequest({ providerCompany, message }) {
   };
 }
 
+function membershipFollowUp() {
+  return {
+    title: "You're missing opportunities",
+    message:
+      "Your Quanta Loop account is ready. Continue membership to unlock materials, matches, and buyer–seller opportunities on the network.",
+  };
+}
+
 module.exports = {
   interestReceived,
   discussionStarted,
@@ -114,4 +122,5 @@ module.exports = {
   savedOpportunityActive,
   newMatchingMaterial,
   introductionRequest,
+  membershipFollowUp,
 };
